@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/FelpsSousa/felpsxp-hub/compare/v1.3.0...v1.4.0) (2026-12-02)
+
+
+### Features
+
+* **projects:** score XP with the public rubric of ADR-0013 ([#128](https://github.com/FelpsSousa/felpsxp-hub/issues/128)) ([52332ef](https://github.com/FelpsSousa/felpsxp-hub/commit/52332ef72ec0dc1ad193601bb7225a3414fafd8f))
+
 ## [1.3.0](https://github.com/FelpsSousa/felpsxp-hub/compare/v1.2.0...v1.3.0) (2026-11-25)
 
 
